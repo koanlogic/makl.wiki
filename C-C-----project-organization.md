@@ -1,5 +1,4 @@
 
-
 ## Introduction
 
 Instead of separately documenting each build template (i.e. program, library, sub directory recursion, etc.) we will illustrate a complete (yet absolutely pointless) mixed C/C++ project that will let us understand how all the available build patterns get together to implement the final build tree.
