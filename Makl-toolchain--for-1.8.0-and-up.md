@@ -1,4 +1,3 @@
-
 ### Cross-compilation with MaKL (for MaKL ver >= 1.8.0 )
 
 Lets create a simple project and compile it for both Linux on ARM and Linux on MIPS.
