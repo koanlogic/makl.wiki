@@ -9,8 +9,8 @@ For instructions on how to installing MaKL on your platform, refer to the top le
 * [MaKL Installation](/koanlogic/makl/wiki/MaKL%20Installation) → installation and setup
 * [MaKL Self Installation](/koanlogic/makl/wiki/MaKL%20Self%20Installation) → using MaKL to install MaKL
 * [C/C++ Project Organization](/koanlogic/makl/wiki/C%20Cpp%20Project%20Organization) → sample project layout
-* Auto Configuration → create a configure script
-* Build → manage a project from scratch to release
+* [Auto Configuration](/koanlogic/makl/wiki/Auto%20Configuration) → create a configure script
+* [Build](/koanlogic/makl/wiki/Build) → manage a project from scratch to release
 * Toolchains and Cross Compilation → create a toolchain file to build for another target
 * Check 3rd Party Features → check special features in dependencies
 * MaKL .maklrc → override system settings
