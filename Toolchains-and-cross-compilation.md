@@ -1,5 +1,4 @@
-
-**NOTE: The following info are valid for MaKL versions older then 1.8.0. If you’re using MaKL ver. 1.8.0 and above see [makl_toolchain_ng](/koanlogic/makl/wiki/Makl%20Toolchain%201.8.0)**
+**NOTE: The following info are valid for MaKL versions older then 1.8.0. If you’re using MaKL ver. 1.8.0 and above see [makl_toolchain_ng](/koanlogic/makl/wiki/Makl-toolchain-for-1.8.0-and-up)**
 
 ## Custom MaKL Toolchains (for MaKL ver < 1.8.0 )
 
@@ -68,5 +67,4 @@ Suppose that after careful inspection you decide that the linux-arm.tc is good f
 
     > mkdir -p /home/me/my-project/target/makl-etc/
     > env MAKL_TC=linux-arm MAKL_ETC=/home/me/my-project/target/makl-etc/ makl-tc
-
 
