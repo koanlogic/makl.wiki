@@ -12,5 +12,5 @@ For instructions on how to installing MaKL on your platform, refer to the top le
 * [Auto Configuration](/koanlogic/makl/wiki/Auto%20Configuration) → create a configure script
 * [Build](/koanlogic/makl/wiki/Build) → manage a project from scratch to release
 * [Toolchains and Cross Compilation](/koanlogic/makl/wiki/Toolchains%20and%20Cross%20Compilation)  → create a toolchain file to build for another target
-* Check 3rd Party Features → check special features in dependencies
-* MaKL .maklrc → override system settings
+* [Check 3rd Party Features](/koanlogic/makl/wiki/Check%203rd%20Party%20Features) → check special features in dependencies
+* [MaKL .maklrc](/koanlogic/makl/wiki/MaKL .maklrc) → override system settings
