@@ -13,7 +13,7 @@ Let’s start by creating a sensible file system layout, like the following,
     test/
         prog/       # sources for the prog(1) tool
         man/        # man page(s) documenting the prog(1) tool
-        libx/       # coustom routines needed by prog(1)
+        libx/       # custom routines needed by prog(1)
         include/    # header files for the library
         autoprog/   # an external dependency (autotools based)
         party/      # 3rd party dependencies handled by MaKL
